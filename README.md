@@ -22,13 +22,9 @@
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
-## 📌 Featured project
+## 📦 Projects
 
-### [SimpleMarkdown](https://github.com/larsfagerbakke/SimpleMarkdown)
-A minimal, dark-themed markdown viewer for the desktop, built with C#.
-
-## 📦 More projects
-
+- **[SimpleMarkdown](https://github.com/larsfagerbakke/SimpleMarkdown)** – A minimal, dark-themed markdown viewer for the desktop, built with C#
 - **[3dmodelviewer](https://github.com/larsfagerbakke/3dmodelviewer)** – Dark-themed Electron viewer for STL and G-code files
 - **[ABViewer](https://github.com/larsfagerbakke/ABViewer)** – Live Azure DevOps work item tree viewer
 
